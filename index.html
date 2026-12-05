@@ -69,8 +69,27 @@
     <script src="./assets/svens-tabs.js" defer=""></script>
     <link rel="stylesheet" crossorigin="" href="./assets/index-Di1vQNld.css"/>
     <link rel="stylesheet" href="./assets/svens-masthead-fix.css"/>
+      <style id="svens-tabs-style">
+    .svens-tabs{ display:flex; flex-wrap:nowrap; width:100%; box-sizing:border-box; border-top:3px double #111; border-bottom:1.5px solid #111; background:#fbfaf7; margin:0; padding:0; font-family:'Libre Franklin', Arial, sans-serif; position:relative; z-index:60; }
+    .svens-tabs-writers{ border-top:none; border-bottom:3px double #111; }
+    .svens-tabs a{ flex:1 1 0; min-width:0; text-align:center; padding:10px 2px; color:#111; text-decoration:none; font-size:13px; font-weight:600; letter-spacing:.1em; text-transform:uppercase; border-right:1px solid #ccc; white-space:nowrap; }
+    .svens-tabs a:last-child{ border-right:none; }
+    .svens-tabs a:hover{ background:#111; color:#fff; }
+    @media (max-width:640px){ .svens-tabs a{ font-size:clamp(7px, 2vw, 10px); letter-spacing:0; padding:8px 0; } }
+    </style>
   </head>
   <body>
+    <nav class="svens-tabs" aria-label="The Svens businesses">
+      <a href="/">Magazine</a>
+      <a href="/jjncotrustbrand/">JJ&amp;CO Trust Brand</a>
+      <a href="/sportsbook/">The Sportsbook</a>
+    </nav>
+    <nav class="svens-tabs svens-tabs-writers" aria-label="The Svens writers">
+      <a href="/jancenutt/">J'ance Nutt</a>
+      <a href="/suki/">Suki Shinoda</a>
+      <a href="/analuci/portfolio/">Ana</a>
+      <a href="/luci/">Luci</a>
+    </nav>
     <div id="root"></div>
 
 
