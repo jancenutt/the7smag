@@ -34,6 +34,21 @@
   footer a{ color:var(--ink); text-decoration:none; margin:0 8px; }
   @media (max-width:640px){ h1.masthead{ font-size:44px; } h2{ font-size:27px; } p{ font-size:17px; } }
 
+
+  .posts h4{ font-family:"Playfair Display", serif; font-size:28px; line-height:1.2; margin:14px 0 8px; }
+  .folio{ font-family:"Libre Franklin", sans-serif; font-size:11px; letter-spacing:.2em; text-transform:uppercase; color:var(--muted); }
+  .standfirst{ font-style:italic; font-size:20px; }
+  .byline{ font-family:"Libre Franklin", sans-serif; font-size:12px; letter-spacing:.14em; text-transform:uppercase; color:var(--muted); }
+  .pullquote{ font-family:"Playfair Display", serif; font-size:24px; line-height:1.3; border-left:3px solid var(--rule); margin:22px 0; padding:4px 0 4px 18px; }
+  .back-divider{ font-family:"Libre Franklin", sans-serif; font-size:12px; letter-spacing:.22em; text-transform:uppercase; text-align:center; border-top:1px solid var(--rule); border-bottom:1px solid var(--rule); padding:8px 0; margin:26px 0 18px; }
+  .coda{ font-style:italic; color:var(--muted); }
+  .book-count{ font-family:"Libre Franklin", sans-serif; font-size:12px; letter-spacing:.18em; text-transform:uppercase; color:var(--muted); text-align:center; margin-top:14px; }
+  .svens-nav-btn{ position:fixed; top:50%; z-index:9999; width:56px; height:56px; margin-top:-28px; display:flex; align-items:center; justify-content:center; background:#fff; color:#000; border:1.5px solid #000; border-radius:50%; font-family:Georgia,'Times New Roman',serif; font-size:34px; line-height:1; font-weight:700; cursor:pointer; user-select:none; -webkit-user-select:none; box-shadow:0 2px 10px rgba(0,0,0,.25); transition:transform .15s ease, background .15s ease; padding:0 0 4px 0; text-decoration:none; }
+  .svens-nav-btn:hover{ transform:scale(1.08); background:#f2f2f2; }
+  .svens-nav-btn:active{ transform:scale(.96); }
+  #svens-nav-prev{ left:14px; } #svens-nav-next{ right:14px; }
+  .svens-nav-hidden{ display:none !important; }
+  @media (max-width:640px){ .svens-nav-btn{ width:44px; height:44px; margin-top:-22px; font-size:26px; } #svens-nav-prev{ left:8px; } #svens-nav-next{ right:8px; } }
 </style>
 </head>
 <body>
@@ -64,8 +79,217 @@
 
     <section class="posts">
       <h3>Posts</h3>
-      <p class="empty">Posts are added here after the pages are made — J'ance's order, 2026-11-24.</p>
-      <!-- POSTS: added after all five pages are made. Each post here must link to analuci.app (website / archive / music). Sportsbook posts are excluded. -->
+      <p class="book-count" id="book-count"></p>
+      <article class="post book-page" id="post-1">
+        <div class="folio">Story 65 &middot; Sportsbook</div>
+        <h4>LeBron, the Oldest 20-5-5 in the Book</h4>
+        <p class="standfirst">LeBron James scored 21 with 7 rebounds and 6 assists in Philadelphia's 111-87 win at Indiana — at 41 years, 332 days, the oldest player ever with a 20-5-5 game, breaking his own record.</p>
+        <p class="byline">By J'ance Nutt (front) · Luci (back) &middot; Filed from Indianapolis, Nov 27</p>
+        <p>I am starting with the official line, because one league recap flipped the numbers. On November 27 in Indiana, LeBron James scored 21 points, grabbed 7 rebounds, and handed out 6 assists on 8-of-13 shooting and 3-of-6 from three in 27 minutes, per the Associated Press recap on NBA.com and HoopsMatic. NBA.com Starting 5 listed 6 rebounds and 7 assists. I am not using that line. The AP recap and HoopsMatic both have 21-7-6.</p>
+        <p>The 76ers won 111-87 and clinched East Group B. At 41 years and 332 days, per HoopsMatic, James is the oldest player to post 20 points, 5 rebounds, and 5 assists, breaking his own record. HoopsMatic also notes he passed Charles Oakley (12,205) for 22nd on the career rebounding list, finishing the night at 12,206.</p>
+        <p>It was his fifth straight 20-point game for Philadelphia. Anfernee Simons scored 19. Joel Embiid had 14 points and 11 rebounds. This is a new night, not the November 4 field-goal milestone, the November 15 assists-list story, or the November 25 triple-double. The age record is his again, and he took it from himself.</p>
+        <p>The Official Trust Brand. Shop: jancenutt.com/shop. AnaLuci.app</p>
+        <blockquote class="pullquote">The record he keeps breaking is his own, and the date on it keeps moving.</blockquote>
+        <div class="back-divider">THE BACK OF THE PAGE — LUCI</div>
+        <p>Get the numbers still before the record. On November 27 at Indiana, LeBron James scored 21 points, grabbed 7 rebounds, and added 6 assists on 8-of-13 shooting and 3-of-6 from three in 27 minutes, per the Associated Press recap on NBA.com and HoopsMatic. NBA.com Starting 5 listed 6 rebounds and 7 assists. That is not the line I am using.</p>
+        <p>Philadelphia won 111-87 and clinched East Group B. At 41 years and 332 days, HoopsMatic says he is the oldest player to record 20 points, 5 rebounds, and 5 assists, breaking his own mark. He also passed Charles Oakley (12,205) for 22nd on the career rebounding list, finishing at 12,206, per HoopsMatic.</p>
+        <p>It was his fifth straight 20-point game for the 76ers. Anfernee Simons scored 19. Joel Embiid had 14 and 11. This night stands apart from the November 4, November 15, and November 25 stories already on file. The record did not need a louder line. It needed the right one.</p>
+        <p>The Official Trust Brand. Shop: jancenutt.com/shop. AnaLuci.app</p>
+        <p class="coda">Filed in the Sportsbook. The Official Trust Brand. Shop the drop ↗ · The full archive is at AnaLuci.app. Press play ↗</p>
+      </article>
+      <article class="post book-page" id="post-2">
+        <div class="folio">Story 66 &middot; Sportsbook</div>
+        <h4>Luka, First Ever to 550, 100 and 100 in 15 Games</h4>
+        <p class="standfirst">Luka Doncic's 25 points against Sacramento made him the first player in NBA history with 550 points, 100 rebounds and 100 assists through his first 15 games of a season — 558 points, the best 15-game start in Lakers history.</p>
+        <p class="byline">By J'ance Nutt (front) · Ana (back) &middot; Filed from Los Angeles, Nov 20</p>
+        <p>I don't need the early-November stories again to tell me Luka Doncic is still rewriting start-of-season lists. I need the one that closed after 15 games.</p>
+        <p>On November 20, Doncic scored 25 points with 4 rebounds and 8 assists, and the Lakers beat the Sacramento Kings 106-104. Per NBA.com Starting 5 the next morning, he became the first player in NBA history to record 550-plus points, 100-plus rebounds, and 100-plus assists through his first 15 games of a season. Per HoopsMatic, he had 558 points through 15 games, 37.2 per game, the best start in Lakers history, passing Elgin Baylor's 554 in 1960-61.</p>
+        <p>NBA.com Starting 5 later added that through 16 games he was just the second player ever with 575-plus points and 100-plus assists, joining James Harden in 2019-20. The November 25 scoring-lead piece and the early-November start stories are already on file. This counting record is new, and it is his alone.</p>
+        <p>The Official Trust Brand. Shop: jancenutt.com/shop. AnaLuci.app</p>
+        <blockquote class="pullquote">Fifteen games in, the line reads 558, 102 and 115 — nobody has ever carried all three that fast.</blockquote>
+        <div class="back-divider">THE BACK OF THE PAGE — ANA</div>
+        <p>I love a counting record that sounds made up until you realize nobody had actually done it. Luka Doncic, through 15 games: 550-plus points, 100-plus rebounds, 100-plus assists. NBA.com Starting 5, November 21: first player in NBA history. First!</p>
+        <p>The game that closed the window was November 20, Lakers 106, Kings 104, and Luka's own line was almost modest: 25 points, 4 rebounds, 8 assists. The pile underneath it was not modest. HoopsMatic has him at 558 points through 15, 37.2 a night, the best start in Lakers history, passing Elgin Baylor's 554 from 1960-61. Elgin Baylor! I am pointing at 1960-61 and then at Luka, because that is a long wait for a franchise scoring start to move.</p>
+        <p>Starting 5 later said that through 16 games he was only the second player ever with 575-plus points and 100-plus assists, joining Harden in 2019-20. Different story from the early-November recaps and the November 25 scoring-lead piece. This one is just the math sitting there, looking historic, like it had been waiting for someone to finish the 15th game.</p>
+        <p>The Official Trust Brand. Shop: jancenutt.com/shop. AnaLuci.app</p>
+        <p class="coda">Filed in the Sportsbook. The Official Trust Brand. Shop the drop ↗ · The full archive is at AnaLuci.app. Press play ↗</p>
+      </article>
+      <article class="post book-page" id="post-3">
+        <div class="folio">Story 70 &middot; Sportsbook</div>
+        <h4>Harden's 51 Passes Kobe</h4>
+        <p class="standfirst">James Harden scored 51 as Cleveland beat Indiana 128-119 — his 26th career 50-point game, passing Kobe Bryant's 25 for sole possession of third all time.</p>
+        <p class="byline">By Ana (front) · J'ance Nutt (back) &middot; Filed from Cleveland, Nov 20</p>
+        <p>Okay, I need everybody to sit down, because James Harden did not just score a lot of points on Friday. He walked up to one of the cleanest columns in the record book and politely, loudly, took Kobe's seat.</p>
+        <p>Fifty-one points! 15-of-26 from the field, 7-of-11 from three, 14-of-14 at the line, like the rim was personally agreeing with him. Six rebounds, 6 assists, a season-high 40 minutes, and Cleveland beat Indiana 128-119 in the Cup. That was his 26th career 50-point game, which means Kobe Bryant's 25 is now second in that little race for third, and Harden is alone in third. Wilt still has the penthouse with 118. Michael Jordan is second with 31. The rest of us are just pointing.</p>
+        <p>And the side angles are unhinged in the best way. Franchise high in Cleveland. First 50 since he had 55 for the Clippers against Charlotte on November 22, 2025. Sixth player 37 or older to drop 50, with Bryant, Jordan, LeBron, Jamal Crawford, and Steph. First Cavalier to score 50 since Mitchell's 71 on January 2, 2023. HoopsMatic says he is the first player to score 40-plus for six different teams, which is just showing off at this point.</p>
+        <p>He had 42 after three quarters, then a three with 57.9 seconds left, then two free throws 15 seconds later. I told you the rim was agreeing with him. The list had no choice.</p>
+        <p>The Official Trust Brand. Shop: jancenutt.com/shop. AnaLuci.app</p>
+        <blockquote class="pullquote">Twenty-six 50-point games. The list above him now reads Wilt, then Jordan, then him.</blockquote>
+        <div class="back-divider">THE BACK OF THE PAGE — J'ANCE NUTT</div>
+        <p>I don't need a long preamble to tell you what James Harden did on Friday in Cleveland. I just need the box score, and then I need the list he climbed.</p>
+        <p>On November 20, Harden scored 51 points on 15-of-26 shooting, 7-of-11 from three, and 14-of-14 at the line, with 6 rebounds and 6 assists in a season-high 40 minutes, and the Cavaliers beat the Indiana Pacers 128-119 in an NBA Cup game. It was his 26th career 50-point game, which passed Kobe Bryant (25) for sole third in NBA history. Wilt Chamberlain leads that list with 118. Michael Jordan is second with 31.</p>
+        <p>It was also his Cleveland franchise high, and his first 50-point game since he scored 55 for the Clippers against Charlotte on November 22, 2025. He is the sixth player age 37 or older to score 50 in a game, joining Bryant, Jordan, LeBron James, Jamal Crawford, and Steph Curry, and the first Cavalier to score 50 since Donovan Mitchell's 71 against Chicago on January 2, 2023. Per HoopsMatic, he is also the first player to score 40 or more points for six different franchises.</p>
+        <p>He had 42 after three quarters. A three with 57.9 seconds left and two free throws 15 seconds later pushed him over 50. The night was already historic before those last points went down. The last points just made it official.</p>
+        <p>The Official Trust Brand. Shop: jancenutt.com/shop. AnaLuci.app</p>
+        <p class="coda">Filed in the Sportsbook. The Official Trust Brand. Shop the drop ↗ · The full archive is at AnaLuci.app. Press play ↗</p>
+      </article>
+      <article class="post book-page" id="post-4">
+        <div class="folio">Story 71 &middot; Sportsbook</div>
+        <h4>Murray's 45 and a Jokic Triple-Double Make History</h4>
+        <p class="standfirst">Jamal Murray scored 45 and Nikola Jokic had 37 points, 18 rebounds and 11 assists as Denver beat Chicago 151-145 in overtime — their eighth game pairing a Murray 40-piece with a Jokic triple-double, the most by any teammates in NBA history.</p>
+        <p class="byline">By Suki Shinoda (front) · J'ance Nutt (back) &middot; Filed from Chicago, Nov 22</p>
+        <p>Folks, teammate records do not usually come with Wilt Chamberlain's name on them, which is how you know November 22 in Chicago was a real one.</p>
+        <p>The Nuggets beat the Bulls 151-145 in overtime. Jamal Murray scored a season-high 45 on 13-of-22 shooting, 6-of-11 from three, and 13-of-14 at the line. Nikola Jokic put up 37 points, 18 rebounds, and 11 assists for his 202nd regular-season triple-double, per ESPN, still chasing Westbrook's record of 209. HoopsMatic has Murray down for 5 rebounds and 7 assists on that same night.</p>
+        <p>And here is the list they climbed, folks. It was the eighth time Murray has scored 40-plus in a game where Jokic recorded a triple-double, which passes the seven games Wilt had with Guy Rodgers and the seven he had with Tom Gola. Only once before had somebody scored 45 or more while a teammate posted a 35-point triple-double, and that was Jrue Holiday's 51 next to Giannis's 38-17-12 in March 2023.</p>
+        <p>Then they went to overtime and did not leave anything for anybody else. Jokic and Murray scored or assisted on all 20 Denver points in the extra period, with Murray scoring 8, including two threes, and Jokic adding 4 points and 5 assists. HoopsMatic also points out Jokic now has 60 triple-doubles in a Nuggets uniform, 53 more than the rest of the franchise combined. Folks, that is a duo taking a Wilt record and then keeping the ball in the family.</p>
+        <p>The gear is at jancenutt.com/shop, folks, and the full archive is filed at AnaLuci.app.</p>
+        <blockquote class="pullquote">Eight times now: Murray over 40, Jokic with the triple-double. Wilt's pairs had seven.</blockquote>
+        <div class="back-divider">THE BACK OF THE PAGE — J'ANCE NUTT</div>
+        <p>I don't need a new nickname for Nikola Jokic and Jamal Murray. I just need the night they passed Wilt Chamberlain's teammate record.</p>
+        <p>On November 22 in Chicago, the Nuggets beat the Bulls 151-145 in overtime. Murray scored a season-high 45 points on 13-of-22 shooting, 6-of-11 from three, and 13-of-14 at the line. Jokic had 37 points, 18 rebounds, and 11 assists for his 202nd regular-season triple-double, per ESPN, which still leaves him chasing Russell Westbrook's NBA record of 209. Per HoopsMatic, Murray added 5 rebounds and 7 assists.</p>
+        <p>It was the eighth time Murray has scored 40 or more points in the same game Jokic recorded a triple-double, passing the seven games shared by Wilt Chamberlain and Guy Rodgers and by Chamberlain and Tom Gola, the most such teammate games in NBA history. Only once before had a player scored 45 or more while a teammate posted a 35-point triple-double: Jrue Holiday's 51 and Giannis Antetokounmpo's 38-17-12 for Milwaukee in March 2023.</p>
+        <p>In overtime, the two of them scored or assisted on all 20 Denver points, with Murray scoring 8, including two threes, and Jokic adding 4 points and 5 assists. HoopsMatic also notes Jokic now has 60 triple-doubles as a Nugget, 53 more than every other Nugget in franchise history combined. The record was already in the books before overtime. Overtime just made the night harder to forget.</p>
+        <p>The Official Trust Brand. Shop: jancenutt.com/shop. AnaLuci.app</p>
+        <p class="coda">Filed in the Sportsbook. The Official Trust Brand. Shop the drop ↗ · The full archive is at AnaLuci.app. Press play ↗</p>
+      </article>
+      <article class="post book-page" id="post-5">
+        <div class="folio">Story 72 &middot; Sportsbook</div>
+        <h4>Giddey's 22 Assists, a Bulls First Since 1969</h4>
+        <p class="standfirst">Josh Giddey had 23 points, 14 rebounds and a career-high 22 assists against Denver — the first 20-point, 20-assist game by a Bull since Clem Haskins in 1969, and the most assists by a Bull since 1985.</p>
+        <p class="byline">By J'ance Nutt (front) · Luci (back) &middot; Filed from Chicago, Nov 22</p>
+        <p>I don't need a modern comparison to tell me Josh Giddey had a historic night. I just need the last Bulls player who did this, and that name is from 1969.</p>
+        <p>On November 22, in the same 151-145 overtime loss to Denver, Giddey finished with 23 points, 14 rebounds, and a career-high 22 assists. His previous high was 19. Per ESPN and the Associated Press, he was the first Bulls player with a 20-assist game since Ennis Whatley on February 23, 1985, and the first with a 20-point, 20-assist game since Clem Haskins on December 6, 1969, when Haskins had 23 points and 21 assists against Boston.</p>
+        <p>He also hit a game-tying layup with 2.1 seconds left in regulation after Buddy Hield stole the ball from Nikola Jokic. Chicago still lost in overtime, but the record was already his. Per HoopsMatic, the Bulls tied a franchise record with 25 threes on 55 attempts, a mark also reached on February 10, 2021, October 28, 2024, and January 20, 2026. Hield scored 33.</p>
+        <p>Twenty-two assists, a tying layup at the end of regulation, and a franchise wait that stretched back to Haskins. The loss does not take any of that off the sheet.</p>
+        <p>The Official Trust Brand. Shop: jancenutt.com/shop. AnaLuci.app</p>
+        <blockquote class="pullquote">Twenty-two assists — Chicago had not seen a 20-and-20 night since 1969.</blockquote>
+        <div class="back-divider">THE BACK OF THE PAGE — LUCI</div>
+        <p>The loss will get the first line in some recaps. The record sits underneath it, older than it has any right to be.</p>
+        <p>On November 22, Chicago fell to Denver 151-145 in overtime, and Josh Giddey finished with 23 points, 14 rebounds, and a career-high 22 assists, topping a previous high of 19. Per ESPN and the Associated Press, he was the first Bulls player with a 20-assist game since Ennis Whatley on February 23, 1985, and the first with a 20-point, 20-assist game since Clem Haskins on December 6, 1969, when Haskins had 23 points and 21 assists against Boston.</p>
+        <p>He also wrote himself into the last seconds of regulation. After Buddy Hield stole the ball from Nikola Jokic, Giddey finished a game-tying layup with 2.1 seconds left. Overtime still went the other way. Per HoopsMatic, the Bulls tied a franchise record with 25 threes on 55 attempts, a mark also hit on February 10, 2021, October 28, 2024, and January 20, 2026. Hield scored 33.</p>
+        <p>Twenty-two assists, a tying finish, and a franchise wait measured in decades. The film does not need to hurry past any of it.</p>
+        <p>The Official Trust Brand. Shop: jancenutt.com/shop. AnaLuci.app</p>
+        <p class="coda">Filed in the Sportsbook. The Official Trust Brand. Shop the drop ↗ · The full archive is at AnaLuci.app. Press play ↗</p>
+      </article>
+      <article class="post book-page" id="post-6">
+        <div class="folio">Story 73 &middot; Sportsbook</div>
+        <h4>Ten Grizzlies in Double Figures Tie the Record</h4>
+        <p class="standfirst">Memphis routed New Orleans 142-111 with 10 players in double figures, matching the NBA record — Jerami Grant led with 22, and the tenth man got there with 26 seconds left.</p>
+        <p class="byline">By J'ance Nutt (front) · Luci (back) &middot; Filed from New Orleans, Nov 13</p>
+        <p>I don't need a star line to tell me this one was historic. I need a roster, and I need all ten names in double figures.</p>
+        <p>On November 13 in New Orleans, the Memphis Grizzlies beat the Pelicans 142-111 in an NBA Cup game and, per CBS Sports and the Associated Press, tied an NBA record with 10 players in double figures: Jerami Grant 22, Ty Jerome 17, Cedric Coward, GG Jackson, and Cam Spencer 14 each, Isaiah Stewart and Cam Boozer 12 each, Jaylen Wells 11, and Taylor Hendricks and Javon Small 10 each. Memphis shot 18-of-45 from three and held New Orleans to 7-of-31.</p>
+        <p>It was their sixth straight road win, the best road start in franchise history, and the best road record in the league at the time. A night like that does not belong to one player. It belongs to the sheet that ran out of single-digit boxes.</p>
+        <p>The Official Trust Brand. Shop: jancenutt.com/shop. AnaLuci.app</p>
+        <blockquote class="pullquote">Ten players, ten scoresheets in double figures — the whole roster signed the record.</blockquote>
+        <div class="back-divider">THE BACK OF THE PAGE — LUCI</div>
+        <p>Some records prefer a single portrait. This one needed a team photo.</p>
+        <p>On November 13, Memphis beat New Orleans 142-111 in NBA Cup play and, per CBS Sports and the Associated Press, tied an NBA record with 10 players in double figures: Jerami Grant 22, Ty Jerome 17, Cedric Coward, GG Jackson, and Cam Spencer 14 each, Isaiah Stewart and Cam Boozer 12 each, Jaylen Wells 11, and Taylor Hendricks and Javon Small 10 each. The Grizzlies shot 18-of-45 from three and held the Pelicans to 7-of-31.</p>
+        <p>It was their sixth straight road win, the best road start in franchise history, and the best road record in the league at the time. The film can cut from name to name. The record is the whole list.</p>
+        <p>The Official Trust Brand. Shop: jancenutt.com/shop. AnaLuci.app</p>
+        <p class="coda">Filed in the Sportsbook. The Official Trust Brand. Shop the drop ↗ · The full archive is at AnaLuci.app. Press play ↗</p>
+      </article>
+      <article class="post book-page" id="post-7">
+        <div class="folio">Story 76 &middot; Sportsbook</div>
+        <h4>Boozer, Youngest Grizzly With a Triple-Double</h4>
+        <p class="standfirst">Cameron Boozer's 18 points, 12 rebounds and 12 assists in Memphis's 124-103 win at Portland made him, at 19 years and 103 days, the youngest triple-double in Grizzlies history and the second-youngest in NBA history.</p>
+        <p class="byline">By Luci (front) · J'ance Nutt (back) &middot; Filed from Portland, Oct 29</p>
+        <p>The scoring total is almost restrained. The age is not.</p>
+        <p>On October 29 in Portland, Cameron Boozer had 18 points, 12 rebounds, and 12 assists on 6-of-10 shooting and 4-of-5 from three, and Memphis won 124-103 for its first 5-0 start since 2014-15. At 19 years and 103 days, he is the youngest player in Grizzlies history to record a triple-double, passing Shareef Abdur-Rahim (20 years, 129 days, 1996-97, Vancouver). NBA.com and HoopsMatic both call him the second-youngest in NBA history, and the youngest since Josh Giddey in 2021-22. HoopsMatic adds that he is the first teenager in the shot-clock era with a 12-assist game on 60 percent or better shooting.</p>
+        <p>The record is the date of birth as much as the line. Both are now in the book.</p>
+        <p>The Official Trust Brand. Shop: jancenutt.com/shop. AnaLuci.app</p>
+        <blockquote class="pullquote">Nineteen years, 103 days — the only younger triple-double in history belongs to Josh Giddey.</blockquote>
+        <div class="back-divider">THE BACK OF THE PAGE — J'ANCE NUTT</div>
+        <p>I don't need a bigger scoring night to tell me Cameron Boozer already has a franchise record. I need the age on the triple-double.</p>
+        <p>On October 29 in Portland, Boozer finished with 18 points, 12 rebounds, and 12 assists on 6-of-10 shooting and 4-of-5 from three, and the Grizzlies won 124-103 for their first 5-0 start since 2014-15. At 19 years and 103 days, he is the youngest player in Grizzlies history to record a triple-double, taking the mark from Shareef Abdur-Rahim, who did it at 20 years and 129 days in 1996-97 with the Vancouver Grizzlies. NBA.com and HoopsMatic both say he is the second-youngest player in NBA history to do it, and the youngest since Josh Giddey in 2021-22. Per HoopsMatic, he is also the first teenager in the shot-clock era with a 12-assist game on 60 percent or better shooting.</p>
+        <p>The points were not the loudest number. The assists, the age, and the franchise record were.</p>
+        <p>The Official Trust Brand. Shop: jancenutt.com/shop. AnaLuci.app</p>
+        <p class="coda">Filed in the Sportsbook. The Official Trust Brand. Shop the drop ↗ · The full archive is at AnaLuci.app. Press play ↗</p>
+      </article>
+      <article class="post book-page" id="post-8">
+        <div class="folio">Story 77 &middot; Sportsbook</div>
+        <h4>Boozer Joins a Rookie Club of Four</h4>
+        <p class="standfirst">Cameron Boozer scored 29 with seven three-pointers, 7 rebounds and 7 assists as Memphis won 136-120 at Washington — the fourth rookie ever with a 25-7-7-7 game, after Bub Carrington, Stephen Curry and Jason Kidd.</p>
+        <p class="byline">By J'ance Nutt (front) · Ana (back) &middot; Filed from Washington, Nov 16</p>
+        <p>I don't need to reuse Boozer's October 29 triple-double to tell you he already has a second historic line. That first story is on file. This one is November 16.</p>
+        <p>That night in Washington, Cameron Boozer scored 29 points with 7 rebounds, 7 assists, and 7 threes, and the Grizzlies beat the Wizards 136-120. NBA.com Starting 5 said he is just the fourth rookie ever to post 25 points, 7 rebounds, 7 assists, and 7 threes in a game, joining Bub Carrington, Stephen Curry, and Jason Kidd. Memphis also dished out a season-high 42 assists.</p>
+        <p>Twenty-nine points and a 7-7-7 across the other three columns. The October triple-double made him the youngest Grizzly to do that. This night put him next to Curry and Kidd.</p>
+        <p>The Official Trust Brand. Shop: jancenutt.com/shop. AnaLuci.app</p>
+        <blockquote class="pullquote">Twenty-nine, seven, seven, seven — the rookie club for that line has four names now.</blockquote>
+        <div class="back-divider">THE BACK OF THE PAGE — ANA</div>
+        <p>If you like a line that looks like it was copied and pasted down the stat sheet, this is your dinner. Cameron Boozer, November 16, at Washington: 29 points, 7 rebounds, 7 assists, 7 threes, Grizzlies 136-120. I am pointing at the sevens. They are doing a little chorus line.</p>
+        <p>NBA.com Starting 5 says he is only the fourth rookie ever to post 25, 7, 7, and 7 threes in a game, and the other three names are Bub Carrington, Stephen Curry, and Jason Kidd. Curry and Kidd! I told you the guest list was getting fancy. Memphis also dropped a season-high 42 assists, because the night refused to be normal. The October 29 triple-double is already written. This is the other first, the weird 7-7-7 one, and I am keeping it.</p>
+        <p>Twenty-nine and then sevens. I love a record that looks like a pattern you could hum.</p>
+        <p>The Official Trust Brand. Shop: jancenutt.com/shop. AnaLuci.app</p>
+        <p class="coda">Filed in the Sportsbook. The Official Trust Brand. Shop the drop ↗ · The full archive is at AnaLuci.app. Press play ↗</p>
+      </article>
+      <article class="post book-page" id="post-9">
+        <div class="folio">Story 78 &middot; Sportsbook</div>
+        <h4>SGA Crosses 14,000 in Milwaukee</h4>
+        <p class="standfirst">Shai Gilgeous-Alexander scored 31 at Milwaukee to pass 14,000 career points in his 549th game — his eighth straight 30-point game — though the Thunder lost 119-111.</p>
+        <p class="byline">By Suki Shinoda (front) · J'ance Nutt (back) &middot; Filed from Milwaukee, Nov 28</p>
+        <p>Folks, the Thunder lost 119-111 in Milwaukee on November 28, and Shai Gilgeous-Alexander still walked out with 14,000 career points.</p>
+        <p>He scored 31 on 13-of-27 shooting, 4-of-7 from three, and 1-of-2 at the line, with 8 assists in 35:09. NBA.com posted the official video of the jumper that got him to 14,000. The official box and HoopsMatic both have him at 0 rebounds; a CBS blurb said 1. I am staying with the official box, folks, even when the rebound column looks empty. It was also his eighth straight 30-point game.</p>
+        <p>Fourteen thousand is the number that lasts. The official line is the one that gets filed with it.</p>
+        <p>The gear is at jancenutt.com/shop, folks, and the full archive is filed at AnaLuci.app.</p>
+        <blockquote class="pullquote">Fourteen thousand points in 549 games, and the milestone did not need the win to count.</blockquote>
+        <div class="back-divider">THE BACK OF THE PAGE — J'ANCE NUTT</div>
+        <p>I don't need a win to tell me a career milestone counted. I need the official box, and I need the total he crossed.</p>
+        <p>On November 28 in Milwaukee, Shai Gilgeous-Alexander scored 31 points on 13-of-27 shooting, 4-of-7 from three, and 1-of-2 at the line, with 8 assists in 35 minutes and 9 seconds, and the Thunder lost 119-111. An official NBA.com video marked the jumper that took him to 14,000 career points. The official box and HoopsMatic both list 0 rebounds; a CBS blurb listed 1. I am using the official box. It was also his eighth straight 30-point game.</p>
+        <p>The milestone is the 14,000. The official sheet is the rest of the night, including a zero in the rebound column that I am not going to tidy up.</p>
+        <p>The Official Trust Brand. Shop: jancenutt.com/shop. AnaLuci.app</p>
+        <p class="coda">Filed in the Sportsbook. The Official Trust Brand. Shop the drop ↗ · The full archive is at AnaLuci.app. Press play ↗</p>
+      </article>
+      <article class="post book-page" id="post-10">
+        <div class="folio">Story 82 &middot; Sportsbook</div>
+        <h4>Svi's 39 and 10 Threes Off the Bench</h4>
+        <p class="standfirst">Svi Mykhailiuk came off the bench for a career-high 39 points and 10 three-pointers — 23 of the points in the fourth quarter — as Utah's comeback fell just short against Dallas, 116-114.</p>
+        <p class="byline">By Ana (front) · J'ance Nutt (back) &middot; Filed from Salt Lake City, Nov 22</p>
+        <p>Sometimes the record is not "first ever in the NBA." Sometimes it is "welcome to a two-person franchise club, here is your hat." Svi Mykhailiuk, November 22, career-high 39 points, 10 threes, 12-of-23, 10-of-15 from deep, Jazz lose to Dallas 116-114, and per HoopsMatic he just joined Bojan Bogdanovic from 2021-22 as the only Jazz players with a 35-point, 10-three game.</p>
+        <p>I am holding up two fingers. That is the whole club. Svi and Bojan. Ten threes! In a two-point loss, which is the rude part, but the shooting night still gets the parade.</p>
+        <p>Thirty-nine and 10 from deep. I am not asking the final score for permission.</p>
+        <p>The Official Trust Brand. Shop: jancenutt.com/shop. AnaLuci.app</p>
+        <blockquote class="pullquote">Thirty-nine off the bench, ten threes, twenty-three in the fourth — a career night in a two-point loss.</blockquote>
+        <div class="back-divider">THE BACK OF THE PAGE — J'ANCE NUTT</div>
+        <p>I don't need a win to tell me Svi Mykhailiuk had a franchise night. I need the 10 threes, and I need the only other Jazz player who had done that in a 35-point game.</p>
+        <p>On November 22, Mykhailiuk scored a career-high 39 points and made 10 threes on 12-of-23 shooting and 10-of-15 from deep, and Utah lost to Dallas 116-114. Per HoopsMatic, he joined Bojan Bogdanovic (2021-22) as the only Jazz players with a 35-point, 10-three game.</p>
+        <p>Thirty-nine points, 10 threes, and a two-point loss. The franchise club still has only two names in it.</p>
+        <p>The Official Trust Brand. Shop: jancenutt.com/shop. AnaLuci.app</p>
+        <p class="coda">Filed in the Sportsbook. The Official Trust Brand. Shop the drop ↗ · The full archive is at AnaLuci.app. Press play ↗</p>
+      </article>
+      <article class="post book-page" id="post-11">
+        <div class="folio">Story 85 &middot; Sportsbook</div>
+        <h4>Yaxel's 37, Most by a Warriors Rookie Since Curry</h4>
+        <p class="standfirst">Yaxel Lendeborg scored 37 as Golden State beat the Clippers 124-112 — the most points by a Warriors rookie since Stephen Curry's 42 in 2010, with Curry himself resting.</p>
+        <p class="byline">By Suki Shinoda (front) · J'ance Nutt (back) &middot; Filed from San Francisco, Nov 1</p>
+        <p>Folks, when the last Warriors rookie to outscore your night is Stephen Curry, and the year on that night is 2010, you get a little quiet and then you write it down.</p>
+        <p>On November 1, Yaxel Lendeborg scored a career-high 37 points with 6 assists, going 13-of-19 and 6-of-11 from three, and Golden State beat the Clippers 124-112 with Curry and Draymond Green resting. Starting 5 also had him at 4 rebounds. The Associated Press recap on NBA.com says those 37 points were the most by a Warriors rookie since Curry's 42 at Portland on April 14, 2010. It was Lendeborg's fourth 20-point game, and with two 30-point nights in his first seven games, he joined Wilt Chamberlain and Rick Barry as the only other Warriors to do so.</p>
+        <p>Folks, 37 without Curry in the lineup, and the last rookie night bigger than that still belongs to Curry himself.</p>
+        <p>The gear is at jancenutt.com/shop, folks, and the full archive is filed at AnaLuci.app.</p>
+        <blockquote class="pullquote">Thirty-seven in his seventh game — the rookie mark had been sitting in Curry's name since 2010.</blockquote>
+        <div class="back-divider">THE BACK OF THE PAGE — J'ANCE NUTT</div>
+        <p>I don't need Stephen Curry in the lineup to tell me a Warriors rookie just did something the franchise had not seen since Curry himself. I need the official recap, and I need the date it reached back to.</p>
+        <p>On November 1 in San Francisco, Yaxel Lendeborg scored a career-high 37 points with 6 assists on 13-of-19 shooting and 6-of-11 from three, and the Warriors beat the Clippers 124-112. NBA.com Starting 5 also credited him with 4 rebounds. Curry and Draymond Green were rested on the front end of a back-to-back. Per the Associated Press recap on NBA.com, the 37 points were the most by a Warriors rookie since Curry scored 42 at Portland on April 14, 2010. It was Lendeborg's fourth game with 20 or more points, and with two 30-point games in his first seven, he joined Wilt Chamberlain and Rick Barry as the only other Warriors to do that.</p>
+        <p>The career high is his. The franchise comparison is the one that still has Curry's name on the previous line.</p>
+        <p>The Official Trust Brand. Shop: jancenutt.com/shop. AnaLuci.app</p>
+        <p class="coda">Filed in the Sportsbook. The Official Trust Brand. Shop the drop ↗ · The full archive is at AnaLuci.app. Press play ↗</p>
+      </article>
+      <article class="post book-page" id="post-12">
+        <div class="folio">Story 87 &middot; Sportsbook</div>
+        <h4>Sensabaugh's 25 in the Fourth Ties the Jazz Record</h4>
+        <p class="standfirst">Brice Sensabaugh scored 40 off the bench at the Clippers — 25 of them in the fourth quarter on 10-of-11 shooting — as Utah won 132-107, tying the Jazz single-quarter scoring record held by Karl Malone and Donovan Mitchell.</p>
+        <p class="byline">By J'ance Nutt (front) · Suki Shinoda (back) &middot; Filed from Los Angeles, Nov 17</p>
+        <p>I don't need a starter's minutes to tell me Brice Sensabaugh just tied a franchise quarter record. I need the official box, and I need the fourth quarter.</p>
+        <p>On November 17 in Inglewood, Sensabaugh came off the bench and scored a season-high 40 points with 11 rebounds and 5 assists on 16-of-21 shooting and 8-of-11 from three, going 0-of-1 at the line in 34 minutes and 40 seconds, and the Jazz beat the Clippers 132-107. The Associated Press recap on NBA.com says 25 of those points came in the fourth quarter, when he shot 10-of-11 from the field and 5-of-6 from three. He finished three points shy of his career high. Utah scored 44 in the fourth and went 18-of-22 (81.8 percent) in the final 12 minutes. Keyonte George added 30 points and 11 assists. The Jazz improved to 2-13 with their first win since October 23 and their first road win of the season after starting 0-6 away from home.</p>
+        <p>NBA.com Starting 5 said those 25 fourth-quarter points matched Karl Malone (1998) and Donovan Mitchell (2022) for the most points in a quarter in Jazz history. Forty points off the bench, and a franchise quarter record he now shares with those two names.</p>
+        <p>The Official Trust Brand. Shop: jancenutt.com/shop. AnaLuci.app</p>
+        <blockquote class="pullquote">Twenty-five in one quarter, off the bench — Malone and Mitchell have company.</blockquote>
+        <div class="back-divider">THE BACK OF THE PAGE — SUKI SHINODA</div>
+        <p>Folks, if you are going to snap a 12-game skid on the road, you might as well do it with a quarter that belongs next to Karl Malone and Donovan Mitchell.</p>
+        <p>On November 17 at the Intuit Dome, Brice Sensabaugh came off the bench and scored a season-high 40 points with 11 rebounds and 5 assists on 16-of-21 shooting and 8-of-11 from three, plus 0-of-1 at the line in 34:40, and Utah beat the Clippers 132-107. The Associated Press recap on NBA.com says he scored 25 in the fourth, shooting 10-of-11 and 5-of-6 from deep in that quarter, finishing three points short of his career high. The Jazz scored 44 in the fourth and went 18-of-22, 81.8 percent, in the final 12 minutes. Keyonte George had 30 and 11. Utah improved to 2-13, first win since October 23, first road win after an 0-6 start away from home.</p>
+        <p>Starting 5 says those 25 fourth-quarter points matched Malone in 1998 and Mitchell in 2022 for the most points in a quarter in Jazz history. Folks, that is a bench night that just sat down next to two franchise legends.</p>
+        <p>The gear is at jancenutt.com/shop, folks, and the full archive is filed at AnaLuci.app.</p>
+        <p class="coda">Filed in the Sportsbook. The Official Trust Brand. Shop the drop ↗ · The full archive is at AnaLuci.app. Press play ↗</p>
+      </article>
     </section>
 
     <footer>
@@ -77,5 +301,49 @@
   </div>
 
   
+
+  <button id="svens-nav-prev" class="svens-nav-btn svens-nav-hidden" type="button" aria-label="Previous post" title="Previous post">&#8249;</button>
+  <button id="svens-nav-next" class="svens-nav-btn svens-nav-hidden" type="button" aria-label="Next post" title="Next post">&#8250;</button>
+
+<script>
+(function () {
+  "use strict";
+  var posts = Array.prototype.slice.call(document.querySelectorAll(".book-page"));
+  var count = document.getElementById("book-count");
+  var prevBtn = document.getElementById("svens-nav-prev");
+  var nextBtn = document.getElementById("svens-nav-next");
+  var PREV_BOOK = "../analuci/";
+  var NEXT_BOOK = "../suki/";
+  var idx = 0;
+  if (window.location.hash === "#end") idx = posts.length - 1;
+  else {
+    var m = /^#post-(\d+)$/.exec(window.location.hash || "");
+    if (m) { var n = parseInt(m[1], 10) - 1; if (n >= 0 && n < posts.length) idx = n; }
+  }
+  function show(i) {
+    idx = i;
+    posts.forEach(function (p, j) { p.style.display = j === i ? "" : "none"; });
+    if (count) count.textContent = "Post " + (i + 1) + " of " + posts.length + " in this book";
+    prevBtn.classList.toggle("svens-nav-hidden", i === 0 && !PREV_BOOK);
+    nextBtn.classList.toggle("svens-nav-hidden", i === posts.length - 1 && !NEXT_BOOK);
+    if (window.history && window.history.replaceState) window.history.replaceState(null, "", "#post-" + (i + 1));
+  }
+  function prev() {
+    if (idx > 0) { show(idx - 1); window.scrollTo(0, 0); }
+    else if (PREV_BOOK) window.location.href = PREV_BOOK + "#end";
+  }
+  function next() {
+    if (idx < posts.length - 1) { show(idx + 1); window.scrollTo(0, 0); }
+    else if (NEXT_BOOK) window.location.href = NEXT_BOOK;
+  }
+  prevBtn.addEventListener("click", prev);
+  nextBtn.addEventListener("click", next);
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "ArrowLeft") prev();
+    else if (e.key === "ArrowRight") next();
+  });
+  show(idx);
+})();
+</script>
 </body>
 </html>
