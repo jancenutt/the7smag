@@ -63,6 +63,12 @@
     .footer-in{ padding:24px 32px; }
   }
   @media (min-width:1024px){ main{ grid-template-columns:1fr 400px; } }
+
+  .pnav{ border-bottom:3px double hsla(46,22%,96%,.35); }
+  .pnav-row{ display:flex; flex-wrap:wrap; justify-content:center; gap:6px 28px; padding:10px 16px; max-width:72rem; margin:0 auto; }
+  .pnav-row + .pnav-row{ border-top:1px solid hsla(46,22%,96%,.2); }
+  .pnav a{ font-family:"Libre Franklin", sans-serif; font-size:11px; font-weight:600; letter-spacing:.22em; text-transform:uppercase; color:hsla(46,22%,96%,.75); text-decoration:none; }
+  .pnav a:hover{ color:var(--paper); }
 </style>
 </head>
 <body>
@@ -74,6 +80,19 @@
       <a class="header-link label" href="https://the7smag.com/">Read the paper →</a>
     </div>
   </header>
+  <nav class="pnav">
+    <div class="pnav-row">
+      <a href="https://the7smag.com/">Magazine</a>
+      <a href="https://the7smag.com/jjncotrustbrand/">JJ&amp;CO Trust Brand</a>
+      <a href="https://the7smag.com/sportsbook/">The Sportsbook</a>
+    </div>
+    <div class="pnav-row pnav-writers">
+      <a href="https://the7smag.com/jancenutt/">J'ance Nutt</a>
+      <a href="https://the7smag.com/suki/">Suki Shinoda</a>
+      <a href="https://the7smag.com/analuci/portfolio/">Ana</a>
+      <a href="https://the7smag.com/luci/">Luci</a>
+    </div>
+  </nav>
   <main>
     <div>
       <p class="kicker label">The Svens · Portfolio № 01</p>

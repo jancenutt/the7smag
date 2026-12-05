@@ -1,21 +1,37 @@
 // The Svens — page tabs under the masthead.
-// Added 2026-11-24 at J'ance's direction: little tabs all the way across
-// under "The Svens" on the main page, one tab per portfolio page, in his
-// order, ALL CAPS: SPORTSBOOK, J'ANCE NUTT, SUKI SHINODA, ANA.LUCI,
-// JJ&CO TRUST BRAND. One line across on mobile too — no stacking.
+// Added 2026-11-24 at J'ance's direction; REBUILT 2026-12-05 at his
+// direction into TWO lines under the masthead, framed by the masthead's
+// rules (thick line, businesses, thin line, writers, thick line):
+//   LINE ONE (the businesses): MAGAZINE · JJ&CO TRUST BRAND · THE SPORTSBOOK
+//   LINE TWO (the writers): J'ANCE NUTT · SUKI SHINODA · ANA · LUCI
+// The writer row comes from the bylines inside the writings themselves:
+// every distinct writer named in a byline across the 117 published
+// stories gets a tab, in his order (J'ance Nutt, Suki Shinoda, Ana,
+// Luci, then any other byline writer in first-appearance order). As of
+// the 2026-12-05 rebuild the bylines name only those four writers.
+// Standing rule: when a NEW writer appears in a byline, add their tab
+// here, make their blank portfolio page from portfolio-template.html,
+// and file their writing into it.
+// She is "Ana" now, not "Ana Luci" — the ANA tab points at her
+// portfolio page. ALL CAPS, one line across on mobile too — no stacking.
 // Lives outside the React bundle (same pattern as svens-nav.js).
-// Placement fix (2026-11-24): the masthead is the LARGEST "The Svens"
-// heading near the TOP of the page — a footer/colophon "The Svens" must
-// never win, or the bar lands at the bottom.
+// Placement: the masthead is the LARGEST "The Svens" heading near the
+// TOP of the page — a footer/colophon "The Svens" must never win, or
+// the bars land at the bottom.
 (function () {
   "use strict";
 
-  var TABS = [
-    { label: "SPORTSBOOK", href: "/sportsbook/" },
+  var BIZ_TABS = [
+    { label: "MAGAZINE", href: "/" },
+    { label: "JJ&CO TRUST BRAND", href: "/jjncotrustbrand/" },
+    { label: "THE SPORTSBOOK", href: "/sportsbook/" }
+  ];
+
+  var WRITER_TABS = [
     { label: "J'ANCE NUTT", href: "/jancenutt/" },
     { label: "SUKI SHINODA", href: "/suki/" },
-    { label: "ANA.LUCI", href: "/analuci/" },
-    { label: "JJ&CO TRUST BRAND", href: "/jjncotrustbrand/" }
+    { label: "ANA", href: "/analuci/portfolio/" },
+    { label: "LUCI", href: "/luci/" }
   ];
 
   var css = [
@@ -25,6 +41,9 @@
     "  background:#fbfaf7; margin:0; padding:0;",
     "  font-family:'Libre Franklin', Arial, sans-serif;",
     "  position:relative; z-index:60;",
+    "}",
+    ".svens-tabs-writers{",
+    "  border-top:none; border-bottom:3px double #111;",
     "}",
     ".svens-tabs a{",
     "  flex:1 1 0; min-width:0; text-align:center; padding:10px 2px;",
@@ -40,11 +59,11 @@
     "}"
   ].join("\n");
 
-  function buildBar() {
+  function buildBar(tabs, extraClass, ariaLabel) {
     var bar = document.createElement("nav");
-    bar.className = "svens-tabs";
-    bar.setAttribute("aria-label", "The Svens pages");
-    TABS.forEach(function (t) {
+    bar.className = "svens-tabs" + (extraClass ? " " + extraClass : "");
+    bar.setAttribute("aria-label", ariaLabel);
+    tabs.forEach(function (t) {
       var a = document.createElement("a");
       a.href = t.href;
       a.textContent = t.label;
@@ -90,7 +109,10 @@
       style.textContent = css;
       document.head.appendChild(style);
     }
-    block.parentElement.insertBefore(buildBar(), block.nextSibling);
+    var biz = buildBar(BIZ_TABS, "", "The Svens businesses");
+    var writers = buildBar(WRITER_TABS, "svens-tabs-writers", "The Svens writers");
+    block.parentElement.insertBefore(writers, block.nextSibling);
+    block.parentElement.insertBefore(biz, writers);
     return true;
   }
 
