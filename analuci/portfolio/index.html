@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Ana’s Portfolio — The Svens Magazine by J’ance Nutt</title>
+<meta name="description" content="Ana’s Portfolio in The Svens magazine by J’ance Nutt — the landing page of Ana’s book: thirty-nine posts, every story she has written or answered, filed from the issue."/>
+<link rel="canonical" href="https://analuci.the7smag.com/portfolio/"/>
+<link rel="icon" type="image/svg+xml" href="https://the7smag.com/favicon.svg"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin=""/>
+<link href="https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Newsreader:ital,opsz,wght@0,6..72,300..800;1,6..72,300..800&family=Libre+Franklin:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet"/>
+<style>
+  :root{ --ink:hsl(45,6%,7%); --paper:hsl(46,22%,96%); }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--ink); color:var(--paper); font-family:"Newsreader", Georgia, serif; }
+  .page{ min-height:100dvh; display:flex; flex-direction:column; }
+  .label{ font-family:"Libre Franklin", sans-serif; text-transform:uppercase; }
+  header{ border-bottom:1px solid hsla(46,22%,96%,.2); }
+  .header-in{ max-width:72rem; margin:0 auto; display:flex; align-items:baseline; justify-content:space-between; padding:16px 20px; }
+  .nameplate{ font-family:"UnifrakturMaguntia", serif; font-size:20px; line-height:1; color:var(--paper); text-decoration:none; }
+  .header-mid{ font-size:10px; font-weight:500; letter-spacing:.2em; color:hsla(46,22%,96%,.55); display:none; }
+  .header-link{ font-size:10px; font-weight:600; letter-spacing:.2em; color:hsla(46,22%,96%,.8); text-decoration:none; }
+  .header-link:hover{ color:var(--paper); }
+  main{ flex:1; width:100%; max-width:72rem; margin:0 auto; display:grid; grid-template-columns:1fr; gap:48px; padding:48px 20px; }
+  .kicker{ font-size:10px; font-weight:600; letter-spacing:.24em; color:hsla(46,22%,96%,.55); margin:0; }
+  h1.title{ font-family:"Playfair Display", serif; font-weight:700; text-transform:uppercase; line-height:.95; letter-spacing:-.01em; margin:16px 0 0; font-size:15vw; }
+  .intro{ margin:24px 0 0; max-width:28rem; font-size:1.05rem; font-style:italic; line-height:1.6; color:hsla(46,22%,96%,.75); }
+  .intro-blank{ margin-top:24px; max-width:28rem; min-height:84px; }
+  .contents{ margin-top:48px; border-top:1px solid hsla(46,22%,96%,.25); }
+  .contents .label{ font-size:10px; font-weight:600; letter-spacing:.24em; color:hsla(46,22%,96%,.55); margin:20px 0 0; }
+  .contents ol{ list-style:none; margin:0; padding:0; }
+  .contents li{ border-bottom:1px solid hsla(46,22%,96%,.15); }
+  .contents li a{ display:flex; align-items:baseline; gap:20px; padding:20px 0; color:inherit; text-decoration:none; }
+  .contents li a:hover .story-title{ text-decoration:underline; text-underline-offset:4px; }
+  .folio{ font-family:"Playfair Display", serif; font-size:14px; font-weight:700; color:hsl(355,75%,68%); white-space:nowrap; }
+  .story-title{ font-size:18px; font-weight:500; line-height:1.35; }
+  .contents-blank{ min-height:380px; }
+  .contents-foot{ margin-top:40px; font-size:10px; font-weight:500; letter-spacing:.2em; color:hsla(46,22%,96%,.45); }
+  .contents-foot a{ color:hsla(46,22%,96%,.85); text-decoration:none; font-weight:600; }
+  .contents-foot a:hover{ color:var(--paper); text-decoration:underline; text-underline-offset:4px; }
+  figure.cover{ margin:0; }
+  .frame{ border:1px solid hsla(46,22%,96%,.4); padding:12px; outline:1px solid hsla(46,22%,96%,.4); outline-offset:4px; }
+  .plate{ position:relative; aspect-ratio:3/4; }
+  .plate img{ display:block; width:100%; height:100%; object-fit:cover; }
+  .plate-top{ position:absolute; inset:0 0 auto 0; padding:20px; text-align:center; }
+  .plate-top .brand{ font-family:"Playfair Display", serif; font-size:24px; font-weight:700; text-transform:uppercase; letter-spacing:.08em; margin:0; }
+  .plate-top .sub{ font-size:9px; font-weight:600; letter-spacing:.3em; color:hsla(46,22%,96%,.85); margin:4px 0 0; }
+  .plate-bottom{ position:absolute; inset:auto 0 0 0; padding:16px; text-align:center; }
+  .plate-bottom p{ font-size:9px; font-weight:500; letter-spacing:.24em; color:hsla(46,22%,96%,.8); margin:0; }
+  figcaption{ margin-top:24px; display:flex; align-items:baseline; justify-content:space-between; font-size:10px; font-weight:500; letter-spacing:.18em; color:hsla(46,22%,96%,.5); min-height:14px; }
+  footer{ border-top:1px solid hsla(46,22%,96%,.2); }
+  .footer-in{ max-width:72rem; margin:0 auto; display:flex; flex-wrap:wrap; align-items:baseline; justify-content:space-between; gap:12px; padding:24px 20px; font-size:10px; font-weight:500; letter-spacing:.18em; color:hsla(46,22%,96%,.5); }
+  .footer-in a{ color:inherit; text-decoration:none; }
+  .footer-in a:hover{ color:var(--paper); }
+  @media (min-width:640px){ .header-mid{ display:block; } h1.title{ font-size:72px; } }
+  @media (min-width:768px){
+    .header-in{ padding:16px 32px; }
+    main{ grid-template-columns:1fr 340px; gap:56px; padding:64px 32px; }
+    h1.title{ font-size:96px; }
+    .story-title{ font-size:20px; }
+    figure.cover{ position:sticky; top:40px; align-self:start; }
+    .footer-in{ padding:24px 32px; }
+  }
+  @media (min-width:1024px){ main{ grid-template-columns:1fr 400px; } }
+</style>
+</head>
+<body>
+<div class="page">
+  <header>
+    <div class="header-in">
+      <a class="nameplate" href="https://the7smag.com/">The Svens</a>
+      <p class="header-mid label">Ana’s Portfolio</p>
+      <a class="header-link label" href="https://the7smag.com/">Read the paper →</a>
+    </div>
+  </header>
+  <main>
+    <div>
+      <p class="kicker label">The Svens · Portfolio № 01</p>
+      <h1 class="title">Ana’s<br/>Portfolio</h1>
+      <p class="intro">Ana writes for The Svens, the magazine of J’ance Nutt — front of the page and back of it. This is her portfolio: thirty-nine posts filed in her book, every story she has written or answered, copied from the issue as it was published.</p>
+      <div class="contents">
+        <p class="label">In the portfolio</p>
+        <ol>
+          <li><a href="../#post-1"><span class="folio">63</span><span class="story-title">Flagg Does What Only LeBron Did as a Teenager</span></a></li>
+          <li><a href="../#post-2"><span class="folio">64</span><span class="story-title">Bane, First Magic Player With Seven Threes and Five Steals</span></a></li>
+          <li><a href="../#post-3"><span class="folio">66</span><span class="story-title">Luka, First Ever to 550, 100 and 100 in 15 Games</span></a></li>
+          <li><a href="../#post-4"><span class="folio">67</span><span class="story-title">Giannis Grabs 23 and Crosses 22,000</span></a></li>
+          <li><a href="../#post-5"><span class="folio">69</span><span class="story-title">Wagner Beats the Nets at 2.4 Seconds</span></a></li>
+          <li><a href="../#post-6"><span class="folio">70</span><span class="story-title">Harden&#x27;s 51 Passes Kobe</span></a></li>
+          <li><a href="../#post-7"><span class="folio">74</span><span class="story-title">Trae Young, 5,000 Assists in 513 Games</span></a></li>
+          <li><a href="../#post-8"><span class="folio">75</span><span class="story-title">Paul George, 2,500 Threes, Fifth-Fastest Ever</span></a></li>
+          <li><a href="../#post-9"><span class="folio">77</span><span class="story-title">Boozer Joins a Rookie Club of Four</span></a></li>
+          <li><a href="../#post-10"><span class="folio">82</span><span class="story-title">Svi&#x27;s 39 and 10 Threes Off the Bench</span></a></li>
+          <li><a href="../#post-11"><span class="folio">83</span><span class="story-title">Sengun Passes Olajuwon in the Rockets Book</span></a></li>
+          <li><a href="../#post-12"><span class="folio">84</span><span class="story-title">Cade&#x27;s 52 With Zero Turnovers</span></a></li>
+          <li><a href="../#post-13"><span class="folio">86</span><span class="story-title">Dybantsa, Youngest Wizard With Back-to-Back 20-and-10s</span></a></li>
+          <li><a href="../#post-14"><span class="folio">88</span><span class="story-title">Forty-Five, Twelve, Eleven, Five Steals, Seven Threes, and a Club With One Chair</span></a></li>
+          <li><a href="../#post-15"><span class="folio">89</span><span class="story-title">Forty, Ten, Seven Blocks, and Then He Made the Guest List a Party of One</span></a></li>
+          <li><a href="../#post-16"><span class="folio">90</span><span class="story-title">Eight Straight 20-and-10s, and the Spurs Ghost of 2003-04 Just Got Company</span></a></li>
+          <li><a href="../#post-17"><span class="folio">91</span><span class="story-title">Thirty-Six Off the Bench, and the Heat Reserved Seat Just Got a New Nameplate</span></a></li>
+          <li><a href="../#post-18"><span class="folio">92</span><span class="story-title">Five Hundred and Two Hundred in 18 Games, Faster Than Mourning</span></a></li>
+          <li><a href="../#post-19"><span class="folio">93</span><span class="story-title">Five Hundred, Two Hundred, One Hundred, and the Fastest Heat Clock in the Book</span></a></li>
+          <li><a href="../#post-20"><span class="folio">94</span><span class="story-title">Nine Thousand Dimes, and the Club That Still Has Only 11 Chairs</span></a></li>
+          <li><a href="../#post-21"><span class="folio">95</span><span class="story-title">Twenty-Three Points, and Zach Randolph Just Got Passed on the Scoring List</span></a></li>
+          <li><a href="../#post-22"><span class="folio">96</span><span class="story-title">Thirty-Point Game No. 242, and Bob McAdoo Just Got Passed</span></a></li>
+          <li><a href="../#post-23"><span class="folio">97</span><span class="story-title">Twenty Straight to Open a Season, and the Last 50 Years Just Tied Jokic</span></a></li>
+          <li><a href="../#post-24"><span class="folio">98</span><span class="story-title">Ten Straight 30s, and the Thunder Streak That Had Been Waiting Since Durant</span></a></li>
+          <li><a href="../#post-25"><span class="folio">99</span><span class="story-title">Seven 30s in 20 Games, and Yes, That Is Past Michael Jordan</span></a></li>
+          <li><a href="../#post-26"><span class="folio">100</span><span class="story-title">Sixteen 20s in 21 Games, Which Is a Different Ladder, and He Climbed That Too</span></a></li>
+          <li><a href="../#post-27"><span class="folio">101</span><span class="story-title">Five Threes, Six Steals, and a Spurs Club That Had Been Just Manu</span></a></li>
+          <li><a href="../#post-28"><span class="folio">102</span><span class="story-title">Twenty-Eight, Eight, Ten, Five Steals, and a Mavericks Club With Three Names</span></a></li>
+          <li><a href="../#post-29"><span class="folio">103</span><span class="story-title">Double-Double No. 573, and Bob Pettit Just Got Passed</span></a></li>
+          <li><a href="../#post-30"><span class="folio">104</span><span class="story-title">Twenty-Two, Six Blocks, and the First Jazz Night Like It Since Gobert</span></a></li>
+          <li><a href="../#post-31"><span class="folio">105</span><span class="story-title">Ten, Thirteen, Thirteen, and the Jazz Triple-Double List Just Changed Chairs</span></a></li>
+          <li><a href="../#post-32"><span class="folio">106</span><span class="story-title">Ten-Assist Game No. 273, and John Wall Just Got Passed</span></a></li>
+          <li><a href="../#post-33"><span class="folio">107</span><span class="story-title">Twelve Points in a Loss, and Bernard King Just Got Passed Anyway</span></a></li>
+          <li><a href="../#post-34"><span class="folio">108</span><span class="story-title">Eleven Rebounds, and Nikola Vucevic Just Got Passed for 35th</span></a></li>
+          <li><a href="../#post-35"><span class="folio">109</span><span class="story-title">Thirty-Point Game No. 23 as a Raptor, and Kawhi Just Got Passed</span></a></li>
+          <li><a href="../#post-36"><span class="folio">110</span><span class="story-title">Seven Threes, Seven Makes, Zero Misses, and I Am Not Blinking</span></a></li>
+          <li><a href="../#post-37"><span class="folio">111</span><span class="story-title">Twenty-Four and 10, Career 20-and-10 Assist Game No. 50, and a Return Night</span></a></li>
+          <li><a href="../#post-38"><span class="folio">115</span><span class="story-title">Eleven Seconds, Two Schools, One Camera Each</span></a></li>
+          <li><a href="../#post-39"><span class="folio">116</span><span class="story-title">The Last Stop</span></a></li>
+        </ol>
+        <p class="contents-foot label"><a href="../">Open Ana’s book →</a> &nbsp;·&nbsp; 39 posts filed</p>
+      </div>
+    </div>
+    <figure class="cover">
+      <div class="frame">
+        <div class="plate">
+          <div class="plate-top">
+            <p class="brand">The Svens</p>
+            <p class="sub label">Ana’s Portfolio</p>
+          </div>
+          <div class="plate-bottom">
+            <p class="label">Portfolio № 01 · The Svens</p>
+          </div>
+        </div>
+      </div>
+      <figcaption class="label"><span>Saturday, December 5, 2026</span><span>Price: one reading</span></figcaption>
+    </figure>
+  </main>
+
+  <footer>
+    <div class="footer-in label">
+      <span>The Svens Publishing &amp; Printing Co.</span>
+      <a href="https://jancenutt.com" target="_blank" rel="noreferrer">J’ance Nutt ↗</a>
+      <a href="https://analuci.app" target="_blank" rel="noreferrer">AnaLuci ↗</a>
+    </div>
+  </footer>
+</div>
+</body>
+</html>

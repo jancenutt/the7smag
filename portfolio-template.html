@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Portfolio — The Svens Magazine by J’ance Nutt</title>
+<meta name="description" content="A portfolio page of The Svens magazine by J’ance Nutt."/>
+<link rel="canonical" href="https://the7smag.com/portfolio-template.html"/>
+<link rel="icon" type="image/svg+xml" href="https://the7smag.com/favicon.svg"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin=""/>
+<link href="https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Newsreader:ital,opsz,wght@0,6..72,300..800;1,6..72,300..800&family=Libre+Franklin:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet"/>
+<style>
+  :root{ --ink:hsl(45,6%,7%); --paper:hsl(46,22%,96%); }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--ink); color:var(--paper); font-family:"Newsreader", Georgia, serif; }
+  .page{ min-height:100dvh; display:flex; flex-direction:column; }
+  .label{ font-family:"Libre Franklin", sans-serif; text-transform:uppercase; }
+  header{ border-bottom:1px solid hsla(46,22%,96%,.2); }
+  .header-in{ max-width:72rem; margin:0 auto; display:flex; align-items:baseline; justify-content:space-between; padding:16px 20px; }
+  .nameplate{ font-family:"UnifrakturMaguntia", serif; font-size:20px; line-height:1; color:var(--paper); text-decoration:none; }
+  .header-mid{ font-size:10px; font-weight:500; letter-spacing:.2em; color:hsla(46,22%,96%,.55); display:none; }
+  .header-link{ font-size:10px; font-weight:600; letter-spacing:.2em; color:hsla(46,22%,96%,.8); text-decoration:none; }
+  .header-link:hover{ color:var(--paper); }
+  main{ flex:1; width:100%; max-width:72rem; margin:0 auto; display:grid; grid-template-columns:1fr; gap:48px; padding:48px 20px; }
+  .kicker{ font-size:10px; font-weight:600; letter-spacing:.24em; color:hsla(46,22%,96%,.55); margin:0; }
+  h1.title{ font-family:"Playfair Display", serif; font-weight:700; text-transform:uppercase; line-height:.95; letter-spacing:-.01em; margin:16px 0 0; font-size:15vw; }
+  .intro{ margin:24px 0 0; max-width:28rem; font-size:1.05rem; font-style:italic; line-height:1.6; color:hsla(46,22%,96%,.75); }
+  .intro-blank{ margin-top:24px; max-width:28rem; min-height:84px; }
+  .contents{ margin-top:48px; border-top:1px solid hsla(46,22%,96%,.25); }
+  .contents .label{ font-size:10px; font-weight:600; letter-spacing:.24em; color:hsla(46,22%,96%,.55); margin:20px 0 0; }
+  .contents ol{ list-style:none; margin:0; padding:0; }
+  .contents li{ border-bottom:1px solid hsla(46,22%,96%,.15); }
+  .contents li a{ display:flex; align-items:baseline; gap:20px; padding:20px 0; color:inherit; text-decoration:none; }
+  .contents li a:hover .story-title{ text-decoration:underline; text-underline-offset:4px; }
+  .folio{ font-family:"Playfair Display", serif; font-size:14px; font-weight:700; color:hsl(355,75%,68%); white-space:nowrap; }
+  .story-title{ font-size:18px; font-weight:500; line-height:1.35; }
+  .contents-blank{ min-height:380px; }
+  .contents-foot{ margin-top:40px; font-size:10px; font-weight:500; letter-spacing:.2em; color:hsla(46,22%,96%,.45); }
+  .contents-foot a{ color:hsla(46,22%,96%,.85); text-decoration:none; font-weight:600; }
+  .contents-foot a:hover{ color:var(--paper); text-decoration:underline; text-underline-offset:4px; }
+  figure.cover{ margin:0; }
+  .frame{ border:1px solid hsla(46,22%,96%,.4); padding:12px; outline:1px solid hsla(46,22%,96%,.4); outline-offset:4px; }
+  .plate{ position:relative; aspect-ratio:3/4; }
+  .plate img{ display:block; width:100%; height:100%; object-fit:cover; }
+  .plate-top{ position:absolute; inset:0 0 auto 0; padding:20px; text-align:center; }
+  .plate-top .brand{ font-family:"Playfair Display", serif; font-size:24px; font-weight:700; text-transform:uppercase; letter-spacing:.08em; margin:0; }
+  .plate-top .sub{ font-size:9px; font-weight:600; letter-spacing:.3em; color:hsla(46,22%,96%,.85); margin:4px 0 0; }
+  .plate-bottom{ position:absolute; inset:auto 0 0 0; padding:16px; text-align:center; }
+  .plate-bottom p{ font-size:9px; font-weight:500; letter-spacing:.24em; color:hsla(46,22%,96%,.8); margin:0; }
+  figcaption{ margin-top:24px; display:flex; align-items:baseline; justify-content:space-between; font-size:10px; font-weight:500; letter-spacing:.18em; color:hsla(46,22%,96%,.5); min-height:14px; }
+  footer{ border-top:1px solid hsla(46,22%,96%,.2); }
+  .footer-in{ max-width:72rem; margin:0 auto; display:flex; flex-wrap:wrap; align-items:baseline; justify-content:space-between; gap:12px; padding:24px 20px; font-size:10px; font-weight:500; letter-spacing:.18em; color:hsla(46,22%,96%,.5); }
+  .footer-in a{ color:inherit; text-decoration:none; }
+  .footer-in a:hover{ color:var(--paper); }
+  @media (min-width:640px){ .header-mid{ display:block; } h1.title{ font-size:72px; } }
+  @media (min-width:768px){
+    .header-in{ padding:16px 32px; }
+    main{ grid-template-columns:1fr 340px; gap:56px; padding:64px 32px; }
+    h1.title{ font-size:96px; }
+    .story-title{ font-size:20px; }
+    figure.cover{ position:sticky; top:40px; align-self:start; }
+    .footer-in{ padding:24px 32px; }
+  }
+  @media (min-width:1024px){ main{ grid-template-columns:1fr 400px; } }
+</style>
+</head>
+<body>
+<div class="page">
+  <header>
+    <div class="header-in">
+      <a class="nameplate" href="https://the7smag.com/">The Svens</a>
+      <p class="header-mid label">&nbsp;</p>
+      <a class="header-link label" href="https://the7smag.com/">Read the paper →</a>
+    </div>
+  </header>
+  <main>
+    <div>
+      <p class="kicker label">&nbsp;</p>
+      <h1 class="title">&nbsp;<br/>&nbsp;</h1>
+      <div class="intro-blank"></div>
+      <div class="contents">
+        <p class="label">&nbsp;</p>
+        <div class="contents-blank"></div>
+        <p class="contents-foot label">&nbsp;</p>
+      </div>
+    </div>
+    <figure class="cover">
+      <div class="frame">
+        <div class="plate">
+
+        </div>
+      </div>
+      <figcaption class="label"><span>&nbsp;</span><span>&nbsp;</span></figcaption>
+    </figure>
+  </main>
+
+  <footer>
+    <div class="footer-in label">
+      <span>The Svens Publishing &amp; Printing Co.</span>
+      <a href="https://jancenutt.com" target="_blank" rel="noreferrer">J’ance Nutt ↗</a>
+      <a href="https://analuci.app" target="_blank" rel="noreferrer">AnaLuci ↗</a>
+    </div>
+  </footer>
+</div>
+</body>
+</html>
